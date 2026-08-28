@@ -1,0 +1,48 @@
+{
+  "dataset_name": "PhiUSIIL Phishing URL (Website)",
+  "source_url": "https://archive.ics.uci.edu/static/public/967/phiusiil+phishing+url+dataset.zip",
+  "uci_page": "https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset",
+  "citation": "Prasad, A. and Chandra, S. (2024). PhiUSIIL Phishing URL (Website) [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5B338  Paper: https://doi.org/10.1016/j.cose.2023.103545",
+  "status": "FULL-public",
+  "original_n": 235795,
+  "used_n": 40000,
+  "subsample_n": 40000,
+  "seed": 42,
+  "split": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "label_coding": {
+    "source_label": "1=legitimate, 0=phishing (PhiUSIIL/UCI)",
+    "is_phishing": "1=phishing, 0=legitimate (this project)"
+  },
+  "original_class_balance": {
+    "n": 235795,
+    "n_phishing": 100945,
+    "n_legitimate": 134850
+  },
+  "used_class_balance": {
+    "n": 40000,
+    "n_phishing": 17124,
+    "n_legitimate": 22876
+  },
+  "split_sizes": {
+    "train": {
+      "n": 28000,
+      "n_phishing": 11987,
+      "n_legitimate": 16013
+    },
+    "val": {
+      "n": 6000,
+      "n_phishing": 2569,
+      "n_legitimate": 3431
+    },
+    "test": {
+      "n": 6000,
+      "n_phishing": 2568,
+      "n_legitimate": 3432
+    }
+  },
+  "features": "URL-string only; page HTML/JS never downloaded"
+}
