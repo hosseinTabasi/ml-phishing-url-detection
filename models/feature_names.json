@@ -1,0 +1,34 @@
+{
+  "feature_names": [
+    "url_length",
+    "n_dots",
+    "n_hyphens",
+    "n_slashes",
+    "n_digits",
+    "scheme_https",
+    "scheme_http",
+    "scheme_none",
+    "n_suspicious_tokens",
+    "ip_host",
+    "n_subdomains",
+    "has_at",
+    "has_extra_slash",
+    "is_shortening"
+  ],
+  "order": [
+    "url_length",
+    "n_dots",
+    "n_hyphens",
+    "n_slashes",
+    "n_digits",
+    "scheme_https",
+    "scheme_http",
+    "scheme_none",
+    "n_suspicious_tokens",
+    "ip_host",
+    "n_subdomains",
+    "has_at",
+    "has_extra_slash",
+    "is_shortening"
+  ]
+}
