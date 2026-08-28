@@ -1,0 +1,82 @@
+{
+  "best_model": "xgboost",
+  "selection_rule": "highest F1 on the test split (positive class = phishing)",
+  "test_metrics": {
+    "logistic_regression": {
+      "accuracy": 0.9935,
+      "precision": 0.9984233346472211,
+      "recall": 0.9863707165109035,
+      "f1": 0.992360430950049,
+      "tn": 3428,
+      "fp": 4,
+      "fn": 35,
+      "tp": 2533,
+      "model": "logistic_regression",
+      "split": "test"
+    },
+    "random_forest": {
+      "accuracy": 0.9961666666666666,
+      "precision": 0.9984332158245202,
+      "recall": 0.992601246105919,
+      "f1": 0.9955086897090412,
+      "tn": 3428,
+      "fp": 4,
+      "fn": 19,
+      "tp": 2549,
+      "model": "random_forest",
+      "split": "test"
+    },
+    "xgboost": {
+      "accuracy": 0.9966666666666667,
+      "precision": 0.9984350547730829,
+      "recall": 0.9937694704049844,
+      "f1": 0.9960967993754879,
+      "tn": 3428,
+      "fp": 4,
+      "fn": 16,
+      "tp": 2552,
+      "model": "xgboost",
+      "split": "test"
+    }
+  },
+  "xgboost_available": true,
+  "dataset": {
+    "name": "PhiUSIIL Phishing URL (Website)",
+    "status": "FULL-public",
+    "original_n": 235795,
+    "used_n": 40000,
+    "split_sizes": {
+      "train": {
+        "n": 28000,
+        "n_phishing": 11987,
+        "n_legitimate": 16013
+      },
+      "val": {
+        "n": 6000,
+        "n_phishing": 2569,
+        "n_legitimate": 3431
+      },
+      "test": {
+        "n": 6000,
+        "n_phishing": 2568,
+        "n_legitimate": 3432
+      }
+    }
+  },
+  "feature_names": [
+    "url_length",
+    "n_dots",
+    "n_hyphens",
+    "n_slashes",
+    "n_digits",
+    "scheme_https",
+    "scheme_http",
+    "scheme_none",
+    "n_suspicious_tokens",
+    "ip_host",
+    "n_subdomains",
+    "has_at",
+    "has_extra_slash",
+    "is_shortening"
+  ]
+}

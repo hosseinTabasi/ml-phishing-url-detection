@@ -1,0 +1,33 @@
+model: xgboost
+selection: highest F1 on the test split (positive class = phishing)
+------------------------------------------------------------------------
+kind: legit-looking
+url: https://www.wikipedia.org
+prediction: legitimate
+P(phishing): 0.0031
+flags: (none)
+------------------------------------------------------------------------
+kind: legit-looking
+url: https://www.bbc.co.uk
+prediction: legitimate
+P(phishing): 0.0019
+flags: (none)
+------------------------------------------------------------------------
+kind: legit-looking
+url: https://www.google.com
+prediction: legitimate
+P(phishing): 0.0025
+flags: (none)
+------------------------------------------------------------------------
+kind: phishing-looking
+url: http://192.168.4.20/secure/paypal/login/verify-account
+prediction: phishing
+P(phishing): 0.9997
+flags: no https; ip host; suspicious words: login, verify, secure, account, paypal
+------------------------------------------------------------------------
+kind: phishing-looking
+url: http://bit.ly/confirm-password-update@free-wallet-bonus.example
+prediction: phishing
+P(phishing): 0.9997
+flags: no https; has_at; shortening; suspicious words: update, free, confirm, password, wallet, bonus
+------------------------------------------------------------------------
